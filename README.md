@@ -1,0 +1,2 @@
+# Dell3440_Hackintosh_Sonoma_EFI
+dell3440 四代 Haswell笔记本电脑黑苹果完美efi
